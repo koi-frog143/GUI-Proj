@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Character_Counter/Character_Counter.iml" filepath="$PROJECT_DIR$/Character_Counter/Character_Counter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Character_Remover/Character_Remover.iml" filepath="$PROJECT_DIR$/Character_Remover/Character_Remover.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/GUI-Proj.iml" filepath="$PROJECT_DIR$/.idea/GUI-Proj.iml" />
+    </modules>
+  </component>
+</project>
